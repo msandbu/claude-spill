@@ -10,6 +10,17 @@
    "storrelse": 19702676,
    "start": "Trehuset.exe",
    "bilde": "trehuset.jpg"
+  },
+  {
+   "id": "virvel-fpv",
+   "navn": "Virvel FPV",
+   "tekst": "Bygg din egen FPV-drone og fly gjennom en forlatt fabrikk og en fjelldal.",
+   "versjon": "2027-01-01-60c1ef",
+   "fil": "VirvelFPV.zip",
+   "sha256": "60c1efbd62ba09f1dec90597fbad31d228ac5e4b715a7aefac193a83c51bdae8",
+   "storrelse": 1063211,
+   "start": "VirvelFPV.exe",
+   "bilde": "virvel.jpg"
   }
  ]
 }
