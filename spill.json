@@ -4,10 +4,10 @@
    "id": "trehuset",
    "navn": "Trehuset",
    "tekst": "Bygg, fisk og jakt om dagen. Om natta kommer de fra skogen.",
-   "versjon": "2027-01-01-9ac058",
+   "versjon": "2027-01-01-943239",
    "fil": "Trehuset.zip",
-   "sha256": "9ac0586f7d2ca3efabbd1e4b09824266bbcd72a0d1fb217e964fb03b0c5863f8",
-   "storrelse": 19613114,
+   "sha256": "9432394808c5eee5a44905d20348380c9e92d33d39e2f9cad1b9bda4fb8bec3a",
+   "storrelse": 19702676,
    "start": "Trehuset.exe",
    "bilde": "trehuset.jpg"
   }
