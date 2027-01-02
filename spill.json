@@ -9,7 +9,9 @@
    "sha256": "ac2bdd1eacd93e550f209c6d4053d950c69198f17440d5cd22c6d26501c73bbc",
    "storrelse": 21487546,
    "start": "Trehuset.exe",
-   "bilde": "trehuset.jpg"
+   "bilde": "trehuset.jpg",
+   "trailer": "trehuset.mpg",
+   "trailer_sha256": "c1c5ad867babf826c1d3aa3c32bc5735d11fd27388e9d727b476479d598e205d"
   },
   {
    "id": "virvel-fpv",
@@ -20,7 +22,9 @@
    "sha256": "60c1efbd62ba09f1dec90597fbad31d228ac5e4b715a7aefac193a83c51bdae8",
    "storrelse": 1063211,
    "start": "VirvelFPV.exe",
-   "bilde": "virvel.jpg"
+   "bilde": "virvel.jpg",
+   "trailer": "virvel.mpg",
+   "trailer_sha256": "33e13d714e6421b59f84f7461bf7b4692855d060568b5bddc98b0e87d7a9e590"
   }
  ]
 }
